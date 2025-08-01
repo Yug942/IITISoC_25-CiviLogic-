@@ -1,0 +1,52 @@
+🏙️ SimCity: Station Edition – Project Overview
+Domain: CiviLogic
+Problem Statement Number: PS-3
+Team ID: CL004
+
+🔍 Objective
+Design and simulate an efficient, safe, and accessible metro station that handles high pedestrian flow, ensures emergency preparedness, and optimizes commuter experience using advanced BIM and simulation tools.
+
+👨‍💻 Tools Used
+AutoCAD – For layout design
+Autodesk Revit – For architectural modeling and layout design
+Oasys MassMotion 11.0.12.0 – For crowd simulation and evacuation analysis
+
+🧠 Key Features
+Multi-level station: Ground, Concourse, and Platform levels
+
+Multiple entries/exits, escalators, lifts, and emergency staircases
+
+Evacuation planning including evacuation chairs for inclusivity
+
+Emergency bottleneck analysis and proposals to add two extra staircases
+
+Simulation under various time conditions and emergency scenarios
+
+Passenger-centric design focusing on accessibility, flow, and comfort
+
+🔧 Challenges Faced
+Limited resources/tutorials for MassMotion
+
+Technical issues in setting up elevators and routing in simulation
+
+High learning curve with BIM tools integration
+
+📈 Outcomes
+Successfully modeled and simulated pedestrian flow
+
+Identified potential choke points and delays
+
+Proposed design optimizations backed by simulation data
+
+🚀 Future Scope
+Integrate real-time crowd sensing and AI-based flow control
+
+Add retail/commercial design aspects for station monetization
+
+Include disabled-friendly tech solutions like automated wayfinding
+
+Extend to multi-modal integration (e.g., metro + bus + taxi hub)
+
+
+
+Drive link for detailed project and analysis : https://drive.google.com/drive/folders/11EYf-9B396cNAgcNnN1W3anrHs9n-kAF?usp=sharing
